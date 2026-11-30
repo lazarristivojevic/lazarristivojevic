@@ -6,12 +6,20 @@ Student sam završne godine informacionih tehnologija na Prirodno-matematičkom 
 
 Posebno me interesuje primena softverskog inženjerstva i analize podataka u automobilskom sportu, uključujući Formulu 1.
 
+## Obrazovanje
+
+- Prirodno-matematički fakultet, Univerzitet u Novom Sadu — Informacione tehnologije (2023–u toku)
+- Matematički fakultet, Univerzitet u Beogradu — Informatika (2021–2023)
+
 ## Tehničke veštine
 
-- Programski jezici: Java, C, C++, SQL, PHP
+- Programiranje i upiti: Java, C, C++, JavaScript, PHP, SQL, PL/SQL
+- Veb tehnologije i formati podataka: HTML, CSS, JSON
 - Baze podataka: Oracle, MySQL, relaciono i dimenziono modelovanje
-- Alati i radni okviri: JPA, Hibernate, Spring Boot, Pentaho, Git, Eclipse
-- Ostala interesovanja: algoritmi, skladišta podataka i projektovanje softvera
+- Biblioteke i radni okviri: Swing, JPA, Hibernate, Spring Boot
+- Inženjerstvo podataka: Pentaho, ETL, OLAP, skladišta podataka
+- Razvojni alati: Git, GitHub, Eclipse, IntelliJ IDEA, Visual Studio Code, Oracle SQL Developer
+- Ostalo: Windows, Linux, LaTeX
 
 ## Projekti
 
@@ -24,6 +32,11 @@ Java Swing desktop aplikacija za upravljanje polaznicima i upisom na kurseve uz 
 Studentski projekat koji integriše istorijske podatke Formule 1 od 2015. do 2025. godine uz Oracle SQL i Pentaho. Obuhvata dimenziono modelovanje, ETL transformacije i izveštaje o bodovima, pit-stopovima i upotrebi guma.
 
 Repozitorijum je trenutno privatan zbog provere uslova redistribucije podataka.
+
+## Dodatna angažovanja
+
+- Privatni časovi matematike i informatike za učenike osnovnih i srednjih škola.
+- Volontiranje na Beogradskom sajmu knjiga kao predstavnik Matematičkog fakulteta.
 
 ## Kontakt
 
