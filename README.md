@@ -6,12 +6,20 @@ I'm a final-year Information Technology student at the Faculty of Sciences, Univ
 
 I'm particularly interested in software and data engineering in motorsport, including Formula 1.
 
+## Education
+
+- Faculty of Sciences, University of Novi Sad — Information Technology (2023–present)
+- Faculty of Mathematics, University of Belgrade — Computer Science (2021–2023)
+
 ## Technical skills
 
-- Programming: Java, C, C++, SQL, PHP
+- Programming and query languages: Java, C, C++, JavaScript, PHP, SQL, PL/SQL
+- Web technologies and data formats: HTML, CSS, JSON
 - Databases: Oracle, MySQL, relational and dimensional modelling
-- Tools and frameworks: JPA, Hibernate, Spring Boot, Pentaho, Git, Eclipse
-- Other interests: algorithms, data warehousing and software design
+- Libraries and frameworks: Swing, JPA, Hibernate, Spring Boot
+- Data engineering: Pentaho, ETL, OLAP, data warehousing
+- Development tools: Git, GitHub, Eclipse, IntelliJ IDEA, Visual Studio Code, Oracle SQL Developer
+- Other: Windows, Linux, LaTeX
 
 ## Projects
 
@@ -24,6 +32,11 @@ A Java Swing desktop application for managing students and course enrolments usi
 A university project integrating historical Formula 1 data from 2015 to 2025 using Oracle SQL and Pentaho. It includes dimensional modelling, ETL transformations and reports on championship points, pit stops and tyre usage.
 
 The repository is currently private while I review the data redistribution terms.
+
+## Additional activities
+
+- Private mathematics and computer science tutoring for primary and secondary school students.
+- Volunteered at the Belgrade Book Fair as a representative of the Faculty of Mathematics.
 
 ## Contact
 
