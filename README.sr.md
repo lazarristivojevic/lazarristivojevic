@@ -27,11 +27,11 @@ Posebno me interesuje primena softverskog inženjerstva i analize podataka u aut
 
 Java Swing desktop aplikacija za upravljanje polaznicima i upisom na kurseve uz JPA, Hibernate i Oracle bazu.
 
-### Skladište podataka za analizu Formule 1
+### [Skladište podataka za analizu Formule 1](https://github.com/lazarristivojevic/formula1-data-warehouse-portfolio)
 
 Studentski projekat koji integriše istorijske podatke Formule 1 od 2015. do 2025. godine uz Oracle SQL i Pentaho. Obuhvata dimenziono modelovanje, ETL transformacije i izveštaje o bodovima, pit-stopovima i upotrebi guma.
 
-Repozitorijum je trenutno privatan zbog provere uslova redistribucije podataka.
+Javna verzija sadrži SQL skripte i ETL transformacije; kompletni skupovi podataka čuvaju se privatno.
 
 ## Dodatna angažovanja
 
