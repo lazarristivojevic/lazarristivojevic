@@ -27,11 +27,11 @@ I'm particularly interested in software and data engineering in motorsport, incl
 
 A Java Swing desktop application for managing students and course enrolments using JPA, Hibernate and Oracle Database.
 
-### Formula 1 Data Warehouse and Analytics
+### [Formula 1 Data Warehouse and Analytics](https://github.com/lazarristivojevic/formula1-data-warehouse-portfolio)
 
 A university project integrating historical Formula 1 data from 2015 to 2025 using Oracle SQL and Pentaho. It includes dimensional modelling, ETL transformations and reports on championship points, pit stops and tyre usage.
 
-The repository is currently private while I review the data redistribution terms.
+The public portfolio includes SQL scripts and ETL transformations; the full datasets are kept private.
 
 ## Additional activities
 
